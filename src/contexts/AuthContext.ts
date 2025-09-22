@@ -1,5 +1,5 @@
 import { createContext } from 'react'
-import type { User } from '@/types/auth.ts'
+import type { User } from '@/types/auth'
 
 type AuthContextType = {
   user: User | null

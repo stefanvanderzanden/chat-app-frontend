@@ -1,7 +1,7 @@
 import { useNavigate } from 'react-router-dom'
 import { Button } from '@/components/ui/button'
 import { useAuth } from '@/hooks/useAuth.ts'
-import { useMeQuery } from '@/hooks/queries/useAuthQueries.ts'
+import { useMeQuery } from '@/hooks/queries/useAuthQueries'
 
 export const TestPage = () => {
   const navigate = useNavigate()
@@ -11,7 +11,7 @@ export const TestPage = () => {
 
   return (
     <div>
-      <h1>Hallo {user?.email}</h1>
+      <h1>Hallo {user?.name}</h1>
       <Button
         variant="outline"
         onClick={() => {
@@ -20,7 +20,7 @@ export const TestPage = () => {
       >
         Homepage
       </Button>
-      <Button variant="secondary" onClick={() => logout()}>
+      <Button variant="outline" onClick={() => logout()}>
         Uitloggen
       </Button>
     </div>

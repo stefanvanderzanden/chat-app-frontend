@@ -3,7 +3,7 @@
 import * as React from 'react'
 import * as SeparatorPrimitive from '@radix-ui/react-separator'
 
-import { cn } from '@/utils/tailwind.ts'
+import { cn } from '@/utils/tailwind'
 
 function Separator({
   className,

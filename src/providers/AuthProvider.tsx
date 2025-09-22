@@ -1,10 +1,10 @@
 import React, { type ReactNode } from 'react'
-import { AuthContext } from '@/context/AuthContext.ts'
+import { AuthContext } from '@/contexts/AuthContext'
 import {
   useLoginMutation,
   useLogoutMutation,
   useMeQuery,
-} from '@/hooks/queries/useAuthQueries.ts'
+} from '@/hooks/queries/useAuthQueries'
 
 interface AuthProviderProps {
   children: ReactNode
@@ -37,7 +37,7 @@ export const AuthProvider: React.FC<AuthProviderProps> = ({ children }) => {
 // import { useState, type ReactNode } from 'react'
 // import type { User } from '@/types/auth.ts'
 // import api, { clearAccessToken, setAccessToken } from '@/utils/api.ts'
-// import { AuthContext } from '@/context/auth/Context'
+// import { AuthContext } from '@/contexts/auth/Context'
 //
 // export const AuthProvider = ({ children }: { children: ReactNode }) => {
 //   const [user, setUser] = useState<User | null>(null)

@@ -6,20 +6,25 @@ import { Homepage } from '@/pages/Homepage'
 import { TestPage } from '@/pages/TestPage'
 import { QueryProvider } from '@/providers/QueryProvider'
 import { AuthProvider } from '@/providers/AuthProvider'
+import ChatInterface from '@/pages/ChatInterface'
+import { WebSocketProvider } from '@/providers/WebSocketProvider'
 
 export const App: FC = () => (
   <QueryProvider>
     <AuthProvider>
-      <Routes>
-        {/* Public */}
-        <Route path="/login" element={<Login />} />
+      <WebSocketProvider>
+        <Routes>
+          {/* Public */}
+          <Route path="/login" element={<Login />} />
 
-        {/* Protected */}
-        <Route element={<ProtectedRoute />}>
-          <Route path="/" element={<Homepage />} />
-          <Route path="/test" element={<TestPage />} />
-        </Route>
-      </Routes>
+          {/* Protected */}
+          <Route element={<ProtectedRoute />}>
+            <Route path="/" element={<Homepage />} />
+            <Route path="/chat" element={<ChatInterface />} />
+            <Route path="/test" element={<TestPage />} />
+          </Route>
+        </Routes>
+      </WebSocketProvider>
     </AuthProvider>
   </QueryProvider>
 )

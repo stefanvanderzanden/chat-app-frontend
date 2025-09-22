@@ -9,10 +9,18 @@ export const Homepage = () => {
       <Button
         variant="outline"
         onClick={() => {
+          navigate('/chat')
+        }}
+      >
+        Chatpage
+      </Button>
+      <Button
+        variant="outline"
+        onClick={() => {
           navigate('/test')
         }}
       >
-        Testpage
+        Chatpage
       </Button>
     </div>
   )

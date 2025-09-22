@@ -1,11 +1,10 @@
 export type User = {
-  id: number
+  id: string
+  name: string
   email: string
-}
-
-export type AuthTokens = {
-  access: string
-  refresh: string
+  avatar?: string
+  status: 'online' | 'offline' | 'away'
+  lastSeen?: string
 }
 
 export type LoginRequest = {
