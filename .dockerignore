@@ -1,0 +1,32 @@
+# node / dependencies
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# build output
+dist
+build
+
+# editor / OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea
+.vscode
+
+# env files (bij voorkeur niet mee kopiëren in image)
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# test / coverage
+coverage
+*.log
